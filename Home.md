@@ -1,4 +1,4 @@
-Welcome to the STARCQIS wiki! Initial readme file is included here. Any changes will be included here.
+Welcome to the STARCQIS wiki! At kickoff, this is just a copy of the README file. Any changes will be included here.
 
 The STARCQIS ("star-kiss") model represents the guiding principles for modernizing U.S. election policy.
 
