@@ -1,12 +1,11 @@
-Welcome to the STARCQIS wiki! At kickoff, this is just a copy of the README file. Any changes will be included here.
+Welcome to the star-kiss wiki! At kickoff, this is just a copy of the README file. Any changes will be included here.
 
-The STARCQIS ("star-kiss") model represents the guiding principles for modernizing U.S. election policy.
+The "star-kiss" model represents the guiding principles for modernizing U.S. election policy.
 
 
-How will the STARCQIS model solve the problem:
+How will the star-kiss model solve the problem:
 
 By promoting consensus on the guiding principles needed to modernize local, state, and U.S. election policy.
-
 
 Why is it needed?
 
