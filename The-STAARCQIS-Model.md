@@ -3,7 +3,7 @@ The STAARCQIS ("Star-Kiss") Model is a set of guiding principles to modernize lo
 ## Secure: 
 Ballots cannot be leaked, thrown out, falsified, or cast multiple times
 
-## Transparent: Monitor ballot flow, count ballots faster, identify errors, and fix errors quickly
+### Transparent: Monitor ballot flow, count ballots faster, identify errors, and fix errors quickly
 
 ## Accessible: Eligible voters have equitable access to exercise voting rights in accordance with State and U.S. Constitutions
 
