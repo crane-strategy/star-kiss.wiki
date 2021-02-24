@@ -1,4 +1,5 @@
-Welcome to the star-kiss wiki! At kickoff, this is just a copy of the README file. Any changes will be included here.
+Welcome to the star-kiss wiki! 
+
 
 The "star-kiss" model represents the guiding principles for modernizing U.S. election policy.
 
