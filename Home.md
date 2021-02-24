@@ -14,7 +14,7 @@ U.S. Election policy needs modernization to address the "2020 U.S. Election Prob
 Consensus at local, state, and national levels will be needed to change policies.
 
 
-What is/are the problem(s) the STARCQIS model seeks to address:
+What is/are the problem(s) the star-kiss model seeks to address:
 
 Lack of consistency in County election policies/procedures and State constitutions was used to dispute local and national elections.
 
